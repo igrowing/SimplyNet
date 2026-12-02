@@ -1,5 +1,7 @@
 # SimplyNet: Network Scanner & Diagnostics
 
+[![Get it on Google Play](https://img.shields.io/badge/Get%20it%20on-Google%20Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.simplytools.simplynet)
+
 ## 🔍 Discover Every Device on Your Network
 
 Ever wondered what's actually connected to your WiFi? SimplyNet gives you complete visibility into your network in seconds.
